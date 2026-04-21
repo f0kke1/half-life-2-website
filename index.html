@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Half-Life 2 Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>HL2 Portal</h1>
+        <nav>
+            <button class="nav-btn active" data-target="#home">Головна</button>
+            <button class="nav-btn" data-target="#history">Історія та Сюжет</button>
+            <button class="nav-btn" data-target="#contact">Контакти</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page-section active">
+            <h2>Ласкаво просимо до Сіті 17</h2>
+            <div class="slider-container">
+                <img src="https://upload.wikimedia.org/wikipedia/en/2/25/Half-Life_2_cover.jpg" class="slide active-slide" alt="HL2 Cover">
+                <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Half-Life_2_gameplay.jpg" class="slide" alt="HL2 Gameplay">
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/69/Half-life2_city17.jpg" class="slide" alt="City 17">
+            </div>
+        </section>
+
+        <section id="history" class="page-section">
+            <h2>Про гру та її створення</h2>
+            <article class="grid-content">
+                <div class="text-block">
+                    <h3>Сюжет гри</h3>
+                    <p>Події розгортаються через кілька років після інциденту в Чорній Мезі. Фізик-теоретик Гордон Фрімен пробуджується зі стазису в антиутопічному Сіті 17. Землю поневолила могутня інопланетна імперія Альянс (Combine). Разом з Алікс Венс та місцевим рухом опору, Гордон має розпочати повстання та звільнити людство.</p>
+                </div>
+                <div class="text-block">
+                    <h3>Початок розробки</h3>
+                    <p>Робота над грою розпочалася у 1999 році. Гейб Ньюелл дав команді розробників майже повну свободу дій на найближчі роки. Головною метою було створити живий світ, який би максимально реалістично реагував на дії гравця, для чого знадобився абсолютно новий технологічний підхід.</p>
+                </div>
+                <div class="text-block">
+                    <h3>Рушій Source та Фізика</h3>
+                    <p>Для проєкту Valve створила власний ігровий рушій — Source з інтеграцією фізики Havok. Це дозволило гравцям взаємодіяти з предметами оточення (особливо за допомогою Гравітаційної гармати), а також забезпечило революційну на той час анімацію облич та емоцій персонажів.</p>
+                </div>
+                <div class="text-block">
+                    <h3>Криза та Реліз</h3>
+                    <p>У 2003 році стався витік даних: хакер викрав сирцевий код гри і виклав його в мережу. Через це офіційний реліз довелося відкласти. Попри всі труднощі, гра вийшла 16 листопада 2004 року, зібрала десятки нагород «Гра року» та назавжди змінила індустрію шутерів.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="contact" class="page-section">
+            <h2>Зворотний зв'язок</h2>
+            <form id="contact-form">
+                <input type="email" id="email" placeholder="Ваш Email" required>
+                <textarea id="message" placeholder="Ваше повідомлення" required></textarea>
+                <button type="submit" id="submit-btn">Відправити запит</button>
+            </form>
+            <div id="form-message"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Half-Life 2 Fan Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
